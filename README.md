@@ -42,8 +42,8 @@ This project is a desktop application designed to implement, solve, and interact
 | Member Name | Student ID / Role | Contributions |
 | :--- | :--- | :--- |
 | **Mazen Emad** | Lead Developer | Algorithm implementation, backend architecture, and core logic |
-| *[Member Name 2]* | GUI Developer | Desktop application layout, button navigation, and UI integration |
-| *[Member Name 3]* | Level Designer / QA | Preset mockups (`easy`, `medium`, `hard`) and system testing |
+|  | GUI Developer | Desktop application layout, button navigation, and UI integration |
+|  | Level Designer / QA | Preset mockups (`easy`, `medium`, `hard`) and system testing |
 
 ---
 
